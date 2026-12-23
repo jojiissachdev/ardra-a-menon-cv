@@ -1,0 +1,275 @@
+/* ==========================================================================
+   ATS-Friendly Premium CV — Single-Column Semantic A4 Layout
+   Optimized for reliable machine parsing while maintaining executive polish.
+   ========================================================================== */
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+.ats-sheet {
+  --ats-navy: #0e2e44;
+  --ats-ink: #182026;
+  --ats-body: #27323a;
+  --ats-muted: #50606b;
+  --ats-rule: #0e2e44;
+  --ats-rule-soft: #cfd8df;
+
+  padding: 36px 46px 34px;
+  color: var(--ats-ink);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background: #ffffff;
+  line-height: 1.44;
+}
+
+/* ---------- Header ---------- */
+
+.ats-header {
+  text-align: center;
+  padding-bottom: 13px;
+  margin-bottom: 16px;
+  border-bottom: 2px solid var(--ats-navy);
+}
+
+.ats-name {
+  margin: 0;
+  font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ats-navy);
+  line-height: 1.1;
+}
+
+.ats-role {
+  margin: 5px 0 7px;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ats-body);
+}
+
+.ats-contact {
+  margin: 0;
+  font-size: 10.5px;
+  color: var(--ats-muted);
+  line-height: 1.4;
+}
+
+.ats-contact a {
+  color: var(--ats-body);
+  text-decoration: none;
+}
+
+.ats-sep {
+  margin: 0 7px;
+  color: #9aa8b2;
+}
+
+/* ---------- Sections ---------- */
+
+.ats-section {
+  margin-bottom: 15px;
+}
+
+.ats-section:last-child {
+  margin-bottom: 0;
+}
+
+.ats-heading {
+  margin: 0 0 7px;
+  padding-bottom: 3px;
+  border-bottom: 1px solid var(--ats-rule-soft);
+  font-size: 10.75px;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--ats-navy);
+}
+
+.ats-summary {
+  margin: 0;
+  font-size: 10.5px;
+  line-height: 1.52;
+  color: var(--ats-body);
+}
+
+/* ---------- Experience ---------- */
+
+.ats-entry {
+  margin-bottom: 8px;
+}
+
+.ats-entry:last-child {
+  margin-bottom: 0;
+}
+
+.ats-entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+
+.ats-entry-title {
+  margin: 0;
+  font-size: 11.25px;
+  font-weight: 700;
+  color: var(--ats-ink);
+}
+
+.ats-entry-org {
+  font-weight: 600;
+  color: var(--ats-body);
+}
+
+.ats-entry-date {
+  font-size: 10.25px;
+  font-weight: 500;
+  font-style: italic;
+  color: var(--ats-muted);
+  white-space: nowrap;
+}
+
+.ats-list {
+  margin: 0;
+  padding-left: 17px;
+  display: flex;
+  flex-direction: column;
+  gap: 3.5px;
+}
+
+.ats-list li {
+  font-size: 10.35px;
+  line-height: 1.46;
+  color: var(--ats-body);
+}
+
+/* ---------- Skills (clean single-column labeled rows) ---------- */
+
+.ats-skills {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ats-skills li {
+  font-size: 10.35px;
+  line-height: 1.45;
+  color: var(--ats-body);
+}
+
+.ats-skills strong {
+  color: var(--ats-ink);
+  font-weight: 600;
+}
+
+/* ---------- Education ---------- */
+
+.ats-edu-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 10.5px;
+  line-height: 1.46;
+  margin-bottom: 4px;
+}
+
+.ats-edu-row:last-child {
+  margin-bottom: 0;
+}
+
+.ats-edu-main {
+  color: var(--ats-body);
+}
+
+.ats-edu-main strong {
+  color: var(--ats-ink);
+  font-weight: 700;
+}
+
+.ats-edu-date {
+  font-size: 10.25px;
+  font-weight: 500;
+  color: var(--ats-muted);
+  white-space: nowrap;
+}
+
+/* ---------- Certifications ---------- */
+
+.ats-plain {
+  margin: 0;
+  font-size: 10.35px;
+  line-height: 1.48;
+  color: var(--ats-body);
+}
+
+.ats-plain strong {
+  color: var(--ats-ink);
+  font-weight: 700;
+}
+
+/* ---------- Research Projects ---------- */
+
+.ats-project {
+  margin-bottom: 7.5px;
+}
+
+.ats-project:last-child {
+  margin-bottom: 0;
+}
+
+.ats-project-title {
+  margin: 0;
+  font-size: 10.35px;
+  line-height: 1.46;
+  color: var(--ats-body);
+}
+
+.ats-project-title strong {
+  color: var(--ats-ink);
+  font-weight: 700;
+}
+
+.ats-project-guide {
+  margin: 2px 0 0;
+  font-size: 10px;
+  color: var(--ats-muted);
+}
+
+.ats-project-guide strong {
+  color: var(--ats-body);
+  font-weight: 600;
+}
+
+/* ---------- Responsive (mobile preview) ---------- */
+
+@media screen and (max-width: 840px) {
+  .ats-sheet {
+    padding: 24px 20px;
+  }
+
+  .ats-name {
+    font-size: 22px;
+  }
+}
+
+/* ---------- Print Tuning ---------- */
+
+@media print {
+  .ats-sheet {
+    height: 297mm;
+    max-height: 297mm;
+    padding: 13mm 16mm 12mm !important;
+  }
+}

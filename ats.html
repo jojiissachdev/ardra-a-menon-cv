@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ardra A Menon — ATS Friendly CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&family=Playfair+Display:wght@600;700&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/common.css" />
+  <link rel="stylesheet" href="css/ats.css" />
+  <link rel="stylesheet" href="css/ats-themes.css" />
+  <link rel="stylesheet" href="css/ats-themes-extra.css" />
+</head>
+<body>
+
+  <div class="cv-app">
+
+    <!-- Left Side Theme Menu (screen only) -->
+    <aside class="cv-sidebar" aria-label="CV theme switcher">
+      <div class="cv-sidebar-header">
+        <div class="cv-sidebar-brand">
+          <h2 class="cv-sidebar-title">CV Themes</h2>
+          <span class="cv-sidebar-subtitle">40 unique layouts · 1-page A4</span>
+        </div>
+        <button type="button" id="btn-sidebar-close" class="cv-sidebar-close" aria-label="Hide theme menu" title="Hide theme menu">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+      </div>
+
+      <!-- Switching Table / Tabs: Professional | ATS -->
+      <div class="cv-sidebar-tabs" role="tablist" aria-label="Theme category">
+        <button type="button" class="cv-tab-btn" role="tab" aria-selected="false" data-tab="professional">
+          Professional <span class="cv-tab-count">20</span>
+        </button>
+        <button type="button" class="cv-tab-btn is-active" role="tab" aria-selected="true" data-tab="ats">
+          ATS <span class="cv-tab-count">20</span>
+        </button>
+      </div>
+
+      <div class="cv-sidebar-body">
+        <div id="theme-list-pro" class="cv-theme-panel" role="tabpanel" aria-label="Professional CV themes"></div>
+        <div id="theme-list-ats" class="cv-theme-panel is-active" role="tabpanel" aria-label="ATS Friendly CV themes"></div>
+      </div>
+
+      <div class="cv-sidebar-footer">
+        <div class="cv-photo-status">
+          <span id="photo-status-dot" class="cv-status-dot" aria-hidden="true"></span>
+          <span id="photo-status-text">ATS mode excludes photos for clean parsing.</span>
+        </div>
+      </div>
+    </aside>
+
+    <div id="cv-sidebar-backdrop" class="cv-sidebar-backdrop" aria-hidden="true"></div>
+
+    <!-- Main Workspace -->
+    <div class="cv-workspace">
+
+      <!-- Floating Toolbar (hidden when printing) -->
+      <div class="cv-toolbar-wrap" role="region" aria-label="CV view controls">
+        <nav class="cv-toolbar">
+          <button type="button" id="btn-sidebar-toggle" class="cv-btn cv-btn-ghost" title="Show or hide theme menu">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
+            Themes
+          </button>
+
+          <div class="cv-switcher" role="tablist" aria-label="Switch CV format">
+            <a href="index.html" class="cv-switch-link" role="tab" aria-selected="false">Professional</a>
+            <a href="ats.html" class="cv-switch-link is-active" role="tab" aria-selected="true">ATS Friendly</a>
+          </div>
+
+          <span class="cv-toolbar-divider" aria-hidden="true"></span>
+
+          <div class="cv-toolbar-actions">
+            <button type="button" id="btn-edit" class="cv-btn cv-btn-ghost" aria-pressed="false" title="Click to edit any text directly in the page">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+              <span class="cv-btn-label">Edit Text</span>
+            </button>
+
+            <button type="button" id="btn-reset" class="cv-btn cv-btn-reset" title="Restore original CV content">
+              Reset
+            </button>
+
+            <button type="button" id="btn-print" class="cv-btn cv-btn-primary" title="Print or save as PDF">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+              Print / Save PDF
+            </button>
+          </div>
+        </nav>
+      </div>
+
+      <div class="cv-edit-banner" role="status">
+        <strong>Edit Mode Active:</strong> Click any highlighted section below to make changes. Your edits save automatically in this browser. Click <strong>Done Editing</strong> when finished.
+      </div>
+
+      <!-- A4 Workspace -->
+      <main class="cv-canvas">
+        <article class="cv-sheet ats-sheet" data-cv-view="ats" data-theme="ats-1" data-pdf-title="Ardra_A_Menon_CV_ATS">
+
+          <header class="ats-header">
+            <h1 class="ats-name" data-editable="true">Ardra A Menon</h1>
+            <p class="ats-role" data-editable="true">Research Associate | Microbiology</p>
+            <p class="ats-contact">
+              <a href="tel:+918438188227" data-editable="true">+91 8438188227</a>
+              <span class="ats-sep">|</span>
+              <a href="mailto:ardramenon21@gmail.com" data-editable="true">ardramenon21@gmail.com</a>
+              <span class="ats-sep">|</span>
+              <span data-editable="true">Pathanamthitta, Kerala, India</span>
+            </p>
+          </header>
+
+          <section class="ats-section" aria-labelledby="ats-summary-heading">
+            <h2 id="ats-summary-heading" class="ats-heading">Professional Summary</h2>
+            <p class="ats-summary" data-editable="true">
+              MSc Microbiology professional currently working as a Research Associate at ICMR since March 2026. Hands-on experience in Chandipura virus research, field collection and processing of sand-fly samples, sand-fly dissection, DNA isolation, RNA extraction and PCR/qPCR. Experienced in laboratory sample handling, documentation and reporting. HACCP Level 3 certified (September 2024).
+            </p>
+          </section>
+
+          <section class="ats-section" aria-labelledby="ats-experience-heading">
+            <h2 id="ats-experience-heading" class="ats-heading">Professional Experience</h2>
+            <div class="ats-entry">
+              <div class="ats-entry-header">
+                <h3 class="ats-entry-title" data-editable="true">
+                  Research Associate <span class="ats-sep">|</span> <span class="ats-entry-org">Indian Council of Medical Research (ICMR)</span>
+                </h3>
+                <span class="ats-entry-date" data-editable="true">March 2026 – Present</span>
+              </div>
+              <ul class="ats-list">
+                <li data-editable="true">Working on a Chandipura virus research project involving field collection of sand-fly samples in Gujarat.</li>
+                <li data-editable="true">Collect, transport and process field samples for laboratory investigation.</li>
+                <li data-editable="true">Perform sand-fly dissection and biological sample preparation for laboratory analysis.</li>
+                <li data-editable="true">Perform DNA isolation, RNA extraction and PCR/qPCR-based molecular work.</li>
+                <li data-editable="true">Maintain sample records and documentation and submit required reports and samples to the project lead/head.</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="ats-section" aria-labelledby="ats-skills-heading">
+            <h2 id="ats-skills-heading" class="ats-heading">Core Skills</h2>
+            <ul class="ats-skills">
+              <li data-editable="true"><strong>Molecular Techniques:</strong> DNA isolation, RNA extraction, PCR, Real-time PCR, qPCR</li>
+              <li data-editable="true"><strong>Microbiology:</strong> Microbiology techniques, laboratory sample processing and handling</li>
+              <li data-editable="true"><strong>Virology Research:</strong> Chandipura virus research, vector-borne disease research</li>
+              <li data-editable="true"><strong>Field &amp; Vector Work:</strong> Sand-fly collection, sample handling/transport, sand-fly dissection</li>
+              <li data-editable="true"><strong>Documentation:</strong> Sample records, report preparation and submission, MS Office</li>
+            </ul>
+          </section>
+
+          <section class="ats-section" aria-labelledby="ats-education-heading">
+            <h2 id="ats-education-heading" class="ats-heading">Education</h2>
+            <div class="ats-edu-row">
+              <span class="ats-edu-main" data-editable="true"><strong>MSc Microbiology</strong> — St. Mary's College for Women, Thiruvalla | Mahatma Gandhi University</span>
+              <span class="ats-edu-date" data-editable="true">2021–2023</span>
+            </div>
+            <div class="ats-edu-row">
+              <span class="ats-edu-main" data-editable="true"><strong>BSc Microbiology</strong> — S.D. College, Alappuzha | University of Kerala</span>
+              <span class="ats-edu-date" data-editable="true">2017–2020</span>
+            </div>
+          </section>
+
+          <section class="ats-section" aria-labelledby="ats-cert-heading">
+            <h2 id="ats-cert-heading" class="ats-heading">Certification</h2>
+            <p class="ats-plain" data-editable="true"><strong>HACCP Level 3</strong> — Completed September 2024</p>
+          </section>
+
+          <section class="ats-section" aria-labelledby="ats-projects-heading">
+            <h2 id="ats-projects-heading" class="ats-heading">Research Projects</h2>
+            <div class="ats-project">
+              <p class="ats-project-title" data-editable="true">
+                <strong>MSc Project:</strong> Effect of Anaerobic Co-Digestion of STP Secondary Sludge with Different Organic Waste on Biogas Yield and Pathogen Load.
+              </p>
+              <p class="ats-project-guide" data-editable="true">
+                <strong>Guided by:</strong> Dr. Krishnakumar B, Senior Principal Scientist | CSIR-NIIST, Trivandrum
+              </p>
+            </div>
+            <div class="ats-project">
+              <p class="ats-project-title" data-editable="true">
+                <strong>BSc Project:</strong> Phytochemical and antidiabetic study of Chloroform and Petroleum ether extract of Syzygium jambosa.
+              </p>
+              <p class="ats-project-guide" data-editable="true">
+                <strong>Guided by:</strong> Dr. Parvathy Prasad | BioRoot, Trivandrum
+              </p>
+            </div>
+          </section>
+
+          <section class="ats-section" aria-labelledby="ats-workshops-heading">
+            <h2 id="ats-workshops-heading" class="ats-heading">Workshops &amp; Training</h2>
+            <ul class="ats-list">
+              <li data-editable="true">National Workshop on Microbes – A Fascinating World of Myriads, organized by IQAC and co-sponsored by MG University, Kottayam; held at St. Mary's College for Women, Thiruvalla.</li>
+              <li data-editable="true">Project Trainee — CSIR-NIIST, Trivandrum</li>
+              <li data-editable="true">Project Trainee — BioRoot, Trivandrum</li>
+              <li data-editable="true">NSS (National Service Scheme)</li>
+            </ul>
+          </section>
+
+          <section class="ats-section" aria-labelledby="ats-languages-heading">
+            <h2 id="ats-languages-heading" class="ats-heading">Languages</h2>
+            <p class="ats-plain" data-editable="true">English | Malayalam | Hindi | Tamil | Telugu</p>
+          </section>
+
+        </article>
+
+        <p class="cv-screen-hint">
+          ATS-optimized single-column layouts — zero photos, clean semantic headings, and selectable text for reliable parsing. Save as PDF with <strong>Margins: None</strong> (A4).
+        </p>
+      </main>
+    </div>
+  </div>
+
+  <div id="cv-toast" class="cv-toast" role="status" aria-live="polite"></div>
+
+  <script src="js/cv.js"></script>
+</body>
+</html>

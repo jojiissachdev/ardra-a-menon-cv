@@ -1,0 +1,342 @@
+/* ==========================================================================
+   ATS-Friendly CV Themes 11–20
+   Strict single-column semantic reading order, zero photos, crisp typography.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   ATS Theme 11: Centered Serif Minimal
+   Ultra-clean centered serif with faint hairline divider beneath header.
+   -------------------------------------------------------------------------- */
+.ats-sheet[data-theme="ats-11"] {
+  --ats-navy: #222222;
+  --ats-rule-soft: #d9d9d9;
+  font-family: 'Source Serif 4', Georgia, serif;
+  padding: 38px 50px 34px;
+}
+
+.ats-sheet[data-theme="ats-11"] .ats-header {
+  border-bottom: 1px solid #bfbfbf;
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+}
+
+.ats-sheet[data-theme="ats-11"] .ats-name {
+  text-transform: none;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.ats-sheet[data-theme="ats-11"] .ats-heading {
+  border-bottom: none;
+  font-size: 10.25px;
+  letter-spacing: 0.14em;
+  margin-bottom: 5px;
+}
+
+/* --------------------------------------------------------------------------
+   ATS Theme 12: Left Accent Stripe
+   Full-height crisp slate-teal left edge border with modern left header.
+   -------------------------------------------------------------------------- */
+.ats-sheet[data-theme="ats-12"] {
+  --ats-navy: #0f4c5c;
+  --ats-rule-soft: #cfe0e5;
+  border-left: 7px solid #0f4c5c;
+  padding: 34px 44px 32px 38px;
+}
+
+.ats-sheet[data-theme="ats-12"] .ats-header {
+  text-align: left;
+  border-bottom: 1.5px solid #0f4c5c;
+  padding-bottom: 11px;
+  margin-bottom: 16px;
+}
+
+.ats-sheet[data-theme="ats-12"] .ats-name {
+  font-family: 'Inter', sans-serif;
+  font-weight: 800;
+  font-size: 27px;
+  text-transform: none;
+}
+
+/* --------------------------------------------------------------------------
+   ATS Theme 13: Uppercase Tracked Pro
+   Executive consulting style: wide letter-spacing & ultra-thin rules.
+   -------------------------------------------------------------------------- */
+.ats-sheet[data-theme="ats-13"] {
+  --ats-navy: #1f2937;
+  --ats-rule-soft: #d1d5db;
+  padding: 36px 46px 32px;
+}
+
+.ats-sheet[data-theme="ats-13"] .ats-header {
+  border-bottom: 1px solid #1f2937;
+  padding-bottom: 14px;
+  margin-bottom: 17px;
+}
+
+.ats-sheet[data-theme="ats-13"] .ats-name {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 23px;
+  letter-spacing: 0.22em;
+}
+
+.ats-sheet[data-theme="ats-13"] .ats-role {
+  letter-spacing: 0.2em;
+  font-size: 10px;
+}
+
+.ats-sheet[data-theme="ats-13"] .ats-heading {
+  letter-spacing: 0.19em;
+  font-size: 9.75px;
+  border-bottom: 1px solid #d1d5db;
+}
+
+/* --------------------------------------------------------------------------
+   ATS Theme 14: Dark Header Strip
+   Solid charcoal semantic header band with pure white selectable text.
+   -------------------------------------------------------------------------- */
+.ats-sheet[data-theme="ats-14"] {
+  --ats-navy: #1e293b;
+  --ats-rule-soft: #cbd5e1;
+  padding: 0 0 30px;
+}
+
+.ats-sheet[data-theme="ats-14"] .ats-header {
+  background: #1e293b;
+  color: #ffffff;
+  border-bottom: 4px solid #334155;
+  text-align: left;
+  padding: 26px 44px 20px;
+  margin-bottom: 18px;
+}
+
+.ats-sheet[data-theme="ats-14"] .ats-name {
+  font-family: 'Inter', sans-serif;
+  font-weight: 800;
+  color: #ffffff;
+  font-size: 27px;
+}
+
+.ats-sheet[data-theme="ats-14"] .ats-role {
+  color: #cbd5e1;
+}
+
+.ats-sheet[data-theme="ats-14"] .ats-contact,
+.ats-sheet[data-theme="ats-14"] .ats-contact a {
+  color: #e2e8f0;
+}
+
+.ats-sheet[data-theme="ats-14"] .ats-section {
+  padding-left: 44px;
+  padding-right: 44px;
+}
+
+/* --------------------------------------------------------------------------
+   ATS Theme 15: Classic Legal Serif
+   Centered bold serif headings flanked by horizontal rules.
+   -------------------------------------------------------------------------- */
+.ats-sheet[data-theme="ats-15"] {
+  --ats-navy: #1c1917;
+  --ats-rule-soft: #a8a29e;
+  font-family: 'Source Serif 4', Georgia, serif;
+  padding: 34px 48px 32px;
+}
+
+.ats-sheet[data-theme="ats-15"] .ats-header {
+  border-bottom: 2px solid #1c1917;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+.ats-sheet[data-theme="ats-15"] .ats-heading {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  border-bottom: none;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  margin-bottom: 7px;
+}
+
+.ats-sheet[data-theme="ats-15"] .ats-heading::before,
+.ats-sheet[data-theme="ats-15"] .ats-heading::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #a8a29e;
+}
+
+/* --------------------------------------------------------------------------
+   ATS Theme 16: Amber Executive Line
+   Left-aligned bold name with warm amber-bronze accent underline.
+   -------------------------------------------------------------------------- */
+.ats-sheet[data-theme="ats-16"] {
+  --ats-navy: #78350f;
+  --ats-rule-soft: #e7e5e4;
+  padding: 36px 44px 32px;
+}
+
+.ats-sheet[data-theme="ats-16"] .ats-header {
+  text-align: left;
+  border-bottom: 3px solid #b45309;
+  padding-bottom: 11px;
+  margin-bottom: 16px;
+}
+
+.ats-sheet[data-theme="ats-16"] .ats-name {
+  font-family: 'Inter', sans-serif;
+  font-weight: 800;
+  color: #1c1917;
+  text-transform: none;
+  font-size: 28px;
+}
+
+.ats-sheet[data-theme="ats-16"] .ats-role {
+  color: #b45309;
+}
+
+.ats-sheet[data-theme="ats-16"] .ats-heading {
+  color: #78350f;
+  border-bottom: 1px solid #d6d3d1;
+}
+
+/* --------------------------------------------------------------------------
+   ATS Theme 17: Pill Section Badges
+   Subtle bordered pill labels for each uppercase section heading.
+   -------------------------------------------------------------------------- */
+.ats-sheet[data-theme="ats-17"] {
+  --ats-navy: #0f172a;
+  --ats-rule-soft: #cbd5e1;
+  padding: 34px 44px 30px;
+}
+
+.ats-sheet[data-theme="ats-17"] .ats-header {
+  text-align: left;
+  border-bottom: 1px solid #cbd5e1;
+  padding-bottom: 11px;
+  margin-bottom: 15px;
+}
+
+.ats-sheet[data-theme="ats-17"] .ats-name {
+  font-family: 'Inter', sans-serif;
+  font-weight: 800;
+  text-transform: none;
+  font-size: 27px;
+}
+
+.ats-sheet[data-theme="ats-17"] .ats-heading {
+  display: inline-block;
+  border: 1px solid #94a3b8;
+  background: #f8fafc;
+  padding: 2.5px 10px;
+  border-radius: 999px;
+  font-size: 9.5px;
+  letter-spacing: 0.12em;
+  margin-bottom: 7px;
+}
+
+/* --------------------------------------------------------------------------
+   ATS Theme 18: Indigo Academic Clean
+   Deep indigo rule, serif name paired with clean Inter body text.
+   -------------------------------------------------------------------------- */
+.ats-sheet[data-theme="ats-18"] {
+  --ats-navy: #312e81;
+  --ats-rule-soft: #c7d2fe;
+  padding: 36px 46px 32px;
+}
+
+.ats-sheet[data-theme="ats-18"] .ats-header {
+  border-bottom: 2.5px solid #312e81;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}
+
+.ats-sheet[data-theme="ats-18"] .ats-name {
+  font-family: 'Playfair Display', Georgia, serif;
+  text-transform: none;
+  font-size: 29px;
+  color: #1e1b4b;
+}
+
+.ats-sheet[data-theme="ats-18"] .ats-role {
+  color: #4338ca;
+}
+
+.ats-sheet[data-theme="ats-18"] .ats-heading {
+  color: #312e81;
+  border-bottom: 1px solid #c7d2fe;
+}
+
+/* --------------------------------------------------------------------------
+   ATS Theme 19: Forest Minimal Grid
+   Deep pine-green headings with subtle dashed section separators.
+   -------------------------------------------------------------------------- */
+.ats-sheet[data-theme="ats-19"] {
+  --ats-navy: #1b4332;
+  --ats-rule-soft: #b7c9bf;
+  padding: 36px 46px 32px;
+}
+
+.ats-sheet[data-theme="ats-19"] .ats-header {
+  text-align: left;
+  border-bottom: 2px solid #1b4332;
+  padding-bottom: 11px;
+  margin-bottom: 15px;
+}
+
+.ats-sheet[data-theme="ats-19"] .ats-name {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  color: #1b4332;
+  font-size: 26px;
+}
+
+.ats-sheet[data-theme="ats-19"] .ats-heading {
+  border-bottom: 1px dashed #749b87;
+  color: #1b4332;
+  font-size: 10.25px;
+}
+
+/* --------------------------------------------------------------------------
+   ATS Theme 20: High-Contrast Press
+   Heavy black top rule + sharp parallel hairline, zero fuzz B&W print.
+   -------------------------------------------------------------------------- */
+.ats-sheet[data-theme="ats-20"] {
+  --ats-navy: #000000;
+  --ats-ink: #000000;
+  --ats-body: #171717;
+  --ats-muted: #404040;
+  --ats-rule-soft: #000000;
+  padding: 32px 44px 30px;
+}
+
+.ats-sheet[data-theme="ats-20"] .ats-header {
+  border-top: 6px solid #000000;
+  border-bottom: 1.5px solid #000000;
+  padding: 12px 0 10px;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.ats-sheet[data-theme="ats-20"] .ats-name {
+  font-family: 'Inter', sans-serif;
+  font-weight: 800;
+  font-size: 30px;
+  letter-spacing: -0.02em;
+}
+
+.ats-sheet[data-theme="ats-20"] .ats-heading {
+  border-bottom: 2px solid #000000;
+  padding-bottom: 2px;
+  font-size: 9.75px;
+  letter-spacing: 0.16em;
+}
+
+@media print {
+  .ats-sheet[data-theme="ats-14"] {
+    padding: 0 0 12mm !important;
+  }
+}

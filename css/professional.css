@@ -1,0 +1,572 @@
+/* ==========================================================================
+   Professional Look — Premium Scientific Executive CV (Two-Column A4)
+   ========================================================================== */
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+.pro-sheet {
+  --pro-primary: #0f4c5c;
+  --pro-primary-dark: #0a3440;
+  --pro-primary-mid: #166073;
+  --pro-gold: #c6a56b;
+  --pro-gold-soft: #f9f4eb;
+  --pro-gold-border: #e7d8bc;
+  --pro-rail-bg: #f3f7f8;
+  --pro-rail-border: #dde6e9;
+  --pro-ink: #1a262d;
+  --pro-ink-soft: #3a4a54;
+  --pro-muted: #5d6f79;
+  --pro-chip-bg: #ffffff;
+  --pro-chip-border: #cfdbe0;
+  --pro-rule: #d9e3e7;
+
+  display: flex;
+  flex-direction: column;
+  color: var(--pro-ink);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background: #ffffff;
+}
+
+/* ---------- Header Banner ---------- */
+
+.pro-header {
+  position: relative;
+  background: linear-gradient(135deg, var(--pro-primary-dark) 0%, var(--pro-primary) 58%, var(--pro-primary-mid) 100%);
+  color: #ffffff;
+  padding: 28px 32px 24px;
+  border-bottom: 3.5px solid var(--pro-gold);
+  overflow: hidden;
+}
+
+.pro-header::before {
+  content: '';
+  position: absolute;
+  top: -70px;
+  right: -50px;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(198, 165, 107, 0.16) 0%, rgba(198, 165, 107, 0) 68%);
+  pointer-events: none;
+}
+
+.pro-header::after {
+  content: '';
+  position: absolute;
+  bottom: -45px;
+  right: 80px;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  pointer-events: none;
+}
+
+.pro-header-top {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.pro-identity {
+  min-width: 0;
+}
+
+.pro-eyebrow {
+  display: inline-block;
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #e9d7b5;
+  margin-bottom: 6px;
+}
+
+.pro-name {
+  margin: 0;
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: 0.015em;
+  color: #ffffff;
+}
+
+.pro-subtitle {
+  margin: 7px 0 0;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.pro-monogram {
+  flex: 0 0 auto;
+  width: 124px;
+  height: 144px;
+  border-radius: 12px;
+  border: 2px solid rgba(233, 215, 181, 0.65);
+  background: rgba(255, 255, 255, 0.07);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #f3e4c7;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+}
+
+.pro-monogram .pro-photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: none;
+}
+
+.pro-monogram.has-photo .pro-photo-img {
+  display: block;
+}
+
+.pro-monogram.has-photo .pro-monogram-text {
+  display: none;
+}
+
+.pro-contact-bar {
+  position: relative;
+  z-index: 1;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 22px;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.pro-contact-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.pro-contact-item svg {
+  width: 12.5px;
+  height: 12.5px;
+  color: #e2c897;
+  flex-shrink: 0;
+}
+
+/* ---------- Two-Column Body ---------- */
+
+.pro-body {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1.54fr 1fr;
+  min-height: 0;
+}
+
+.pro-main {
+  padding: 24px 26px 24px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.pro-rail {
+  background: var(--pro-rail-bg);
+  border-left: 1px solid var(--pro-rail-border);
+  padding: 24px 26px 24px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* ---------- Section Headings ---------- */
+
+.pro-section-title {
+  margin: 0 0 10px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--pro-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 5px;
+  border-bottom: 1.5px solid var(--pro-rule);
+}
+
+.pro-section-title::before {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 1.5px;
+  background: var(--pro-gold);
+  flex-shrink: 0;
+}
+
+/* ---------- Summary ---------- */
+
+.pro-summary-box {
+  margin: 0;
+  padding: 10px 14px;
+  background: #f8fbfc;
+  border-left: 3px solid var(--pro-primary);
+  border-radius: 0 6px 6px 0;
+  font-size: 11px;
+  line-height: 1.55;
+  color: var(--pro-ink-soft);
+}
+
+/* ---------- Experience Timeline ---------- */
+
+.pro-timeline {
+  position: relative;
+  padding-left: 16px;
+}
+
+.pro-timeline::before {
+  content: '';
+  position: absolute;
+  left: 3.5px;
+  top: 7px;
+  bottom: 6px;
+  width: 1.5px;
+  background: #cbd8dd;
+}
+
+.pro-exp-item {
+  position: relative;
+}
+
+.pro-exp-item::before {
+  content: '';
+  position: absolute;
+  left: -16px;
+  top: 5px;
+  width: 8.5px;
+  height: 8.5px;
+  border-radius: 50%;
+  background: var(--pro-primary);
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 1.5px var(--pro-primary);
+}
+
+.pro-exp-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.pro-exp-role {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--pro-ink);
+}
+
+.pro-exp-date {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--pro-primary);
+  background: #e9f2f4;
+  padding: 2.5px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.pro-exp-org {
+  margin: 2px 0 8px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--pro-muted);
+}
+
+.pro-bullets {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 5.5px;
+}
+
+.pro-bullets li {
+  position: relative;
+  padding-left: 13px;
+  font-size: 10.75px;
+  line-height: 1.48;
+  color: var(--pro-ink-soft);
+}
+
+.pro-bullets li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 6.5px;
+  width: 4.5px;
+  height: 4.5px;
+  border-radius: 50%;
+  background: var(--pro-gold);
+}
+
+/* ---------- Research Projects ---------- */
+
+.pro-project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pro-project-card {
+  padding: 10px 13px;
+  border: 1px solid var(--pro-rule);
+  border-left: 3px solid var(--pro-primary);
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.pro-project-tag {
+  display: inline-block;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pro-primary);
+  margin-bottom: 3px;
+}
+
+.pro-project-title {
+  margin: 0;
+  font-size: 10.75px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--pro-ink);
+}
+
+.pro-project-guide {
+  margin: 4px 0 0;
+  font-size: 10px;
+  line-height: 1.4;
+  color: var(--pro-muted);
+}
+
+.pro-project-guide strong {
+  color: var(--pro-ink-soft);
+  font-weight: 600;
+}
+
+/* ---------- Workshops & Training (main bottom) ---------- */
+
+.pro-training-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 5.5px;
+}
+
+.pro-training-list li {
+  position: relative;
+  padding-left: 13px;
+  font-size: 10.5px;
+  line-height: 1.46;
+  color: var(--pro-ink-soft);
+}
+
+.pro-training-list li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--pro-primary);
+  font-size: 10px;
+}
+
+/* ---------- Sidebar: Skills ---------- */
+
+.pro-skill-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.pro-skill-label {
+  margin: 0 0 5px;
+  font-size: 9.75px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--pro-ink);
+}
+
+.pro-chip-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4.5px;
+}
+
+.pro-chip {
+  display: inline-block;
+  padding: 3px 7.5px;
+  font-size: 9.5px;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--pro-primary-dark);
+  background: var(--pro-chip-bg);
+  border: 1px solid var(--pro-chip-border);
+  border-radius: 4px;
+}
+
+/* ---------- Sidebar: Education ---------- */
+
+.pro-edu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.pro-edu-item {
+  padding-bottom: 10px;
+  border-bottom: 1px dashed #cfdbe0;
+}
+
+.pro-edu-item:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.pro-edu-degree {
+  margin: 0;
+  font-size: 11.25px;
+  font-weight: 700;
+  color: var(--pro-ink);
+}
+
+.pro-edu-school {
+  margin: 2px 0 0;
+  font-size: 10.25px;
+  font-weight: 500;
+  line-height: 1.38;
+  color: var(--pro-ink-soft);
+}
+
+.pro-edu-meta {
+  margin: 3px 0 0;
+  font-size: 9.75px;
+  color: var(--pro-muted);
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.pro-edu-year {
+  font-weight: 600;
+  color: var(--pro-primary);
+  white-space: nowrap;
+}
+
+/* ---------- Sidebar: Certification ---------- */
+
+.pro-cert-card {
+  padding: 10px 12px;
+  background: var(--pro-gold-soft);
+  border: 1px solid var(--pro-gold-border);
+  border-left: 3px solid var(--pro-gold);
+  border-radius: 6px;
+}
+
+.pro-cert-title {
+  margin: 0;
+  font-size: 11.25px;
+  font-weight: 700;
+  color: #4b3a1c;
+}
+
+.pro-cert-meta {
+  margin: 2px 0 0;
+  font-size: 10px;
+  color: #70582c;
+  font-weight: 500;
+}
+
+/* ---------- Sidebar: Languages ---------- */
+
+.pro-lang-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5.5px;
+}
+
+.pro-lang-pill {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--pro-primary);
+  background: #e6f0f3;
+  padding: 3.5px 10px;
+  border-radius: 999px;
+}
+
+/* ---------- Responsive (mobile preview) ---------- */
+
+@media screen and (max-width: 840px) {
+  .pro-header {
+    padding: 22px 20px 18px;
+  }
+
+  .pro-name {
+    font-size: 26px;
+  }
+
+  .pro-monogram {
+    display: none;
+  }
+
+  .pro-body {
+    grid-template-columns: 1fr;
+  }
+
+  .pro-main,
+  .pro-rail {
+    padding: 20px;
+  }
+
+  .pro-rail {
+    border-left: none;
+    border-top: 1px solid var(--pro-rail-border);
+  }
+}
+
+/* ---------- Print Tuning ---------- */
+
+@media print {
+  .pro-sheet {
+    height: 297mm;
+    max-height: 297mm;
+    overflow: hidden;
+  }
+
+  .pro-body {
+    grid-template-columns: 1.54fr 1fr !important;
+  }
+}

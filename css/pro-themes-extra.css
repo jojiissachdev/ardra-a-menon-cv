@@ -1,0 +1,1040 @@
+/* ==========================================================================
+   Professional CV Themes 11–20
+   Builds on professional.css + pro-themes.css with bold portrait sizes
+   and 10 additional structurally distinct editorial layouts.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Theme 11: Terracotta Editorial
+   Sunlit cream header, terracotta offset portrait, warm editorial hierarchy.
+   -------------------------------------------------------------------------- */
+.pro-sheet[data-theme="pro-11"] {
+  --pro-primary: #b4532a;
+  --pro-primary-dark: #7c3518;
+  --pro-gold: #d97742;
+  --pro-rail-bg: #faf4ef;
+  --pro-rail-border: #ead7c8;
+  --pro-ink: #2b1d17;
+  --pro-ink-soft: #4e382e;
+  --pro-muted: #7a5c4e;
+  --pro-rule: #e6d0be;
+}
+
+.pro-sheet[data-theme="pro-11"] .pro-header {
+  background: #fdf6ef;
+  color: #2b1d17;
+  padding: 24px 32px 18px;
+  border-top: 8px solid #b4532a;
+  border-bottom: 2px solid #d97742;
+}
+
+.pro-sheet[data-theme="pro-11"] .pro-header::before,
+.pro-sheet[data-theme="pro-11"] .pro-header::after {
+  display: none;
+}
+
+.pro-sheet[data-theme="pro-11"] .pro-header-top {
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  gap: 22px;
+}
+
+.pro-sheet[data-theme="pro-11"] .pro-monogram {
+  width: 122px;
+  height: 140px;
+  border-radius: 6px;
+  background: #b4532a;
+  border: 2px solid #7c3518;
+  color: #fdf6ef;
+  box-shadow: 6px 6px 0 #e6b89c;
+}
+
+.pro-sheet[data-theme="pro-11"] .pro-eyebrow {
+  color: #b4532a;
+}
+
+.pro-sheet[data-theme="pro-11"] .pro-name {
+  color: #2b1d17;
+  font-size: 32px;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.pro-sheet[data-theme="pro-11"] .pro-subtitle {
+  color: #7c3518;
+}
+
+.pro-sheet[data-theme="pro-11"] .pro-contact-bar {
+  color: #4e382e;
+  border-top: 1px solid #e6d0be;
+}
+
+.pro-sheet[data-theme="pro-11"] .pro-contact-item svg {
+  color: #b4532a;
+}
+
+.pro-sheet[data-theme="pro-11"] .pro-section-title {
+  color: #b4532a;
+  border-bottom: 1.5px solid #e6d0be;
+}
+
+.pro-sheet[data-theme="pro-11"] .pro-section-title::before {
+  background: #b4532a;
+  border-radius: 50%;
+}
+
+.pro-sheet[data-theme="pro-11"] .pro-summary-box {
+  background: #fdf8f4;
+  border-left: 3px solid #b4532a;
+}
+
+.pro-sheet[data-theme="pro-11"] .pro-exp-date {
+  background: #f5e1d4;
+  color: #7c3518;
+}
+
+.pro-sheet[data-theme="pro-11"] .pro-project-card {
+  border-color: #ead7c8;
+  border-left: 3px solid #b4532a;
+}
+
+.pro-sheet[data-theme="pro-11"] .pro-chip {
+  border-color: #dfc3ae;
+  color: #5a2c16;
+}
+
+.pro-sheet[data-theme="pro-11"] .pro-cert-card {
+  background: #f8ebe2;
+  border-color: #e4c3ad;
+  border-left-color: #b4532a;
+}
+
+.pro-sheet[data-theme="pro-11"] .pro-cert-title {
+  color: #7c3518;
+}
+
+.pro-sheet[data-theme="pro-11"] .pro-cert-meta {
+  color: #9a4722;
+}
+
+.pro-sheet[data-theme="pro-11"] .pro-lang-pill {
+  background: #b4532a;
+  color: #ffffff;
+}
+
+/* --------------------------------------------------------------------------
+   Theme 12: Emerald Executive Split (Dark Right Sidebar)
+   Reversed full-height dark emerald right column with white left canvas.
+   -------------------------------------------------------------------------- */
+.pro-sheet[data-theme="pro-12"] {
+  --pro-primary: #065f46;
+  --pro-primary-dark: #064e3b;
+  --pro-gold: #d4af37;
+  --pro-gold-soft: #0b4a3a;
+  --pro-gold-border: rgba(212, 175, 55, 0.45);
+  --pro-rail-bg: #0b3b2e;
+  --pro-rail-border: #065f46;
+  --pro-ink: #111f1b;
+  --pro-ink-soft: #2e453d;
+  --pro-muted: #526e64;
+  --pro-rule: #d5e4de;
+
+  display: grid;
+  grid-template-columns: 1fr 74mm;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "main header"
+    "main rail";
+}
+
+.pro-sheet[data-theme="pro-12"] .pro-header {
+  grid-area: header;
+  background: var(--pro-rail-bg);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-left: 3px solid var(--pro-gold);
+  padding: 24px 18px 16px;
+}
+
+.pro-sheet[data-theme="pro-12"] .pro-header::before,
+.pro-sheet[data-theme="pro-12"] .pro-header::after {
+  display: none;
+}
+
+.pro-sheet[data-theme="pro-12"] .pro-header-top {
+  flex-direction: column-reverse;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.pro-sheet[data-theme="pro-12"] .pro-monogram {
+  width: 144px;
+  height: 144px;
+  border-radius: 50%;
+  border: 3px solid var(--pro-gold);
+  font-size: 38px;
+}
+
+.pro-sheet[data-theme="pro-12"] .pro-name {
+  font-size: 21px;
+}
+
+.pro-sheet[data-theme="pro-12"] .pro-subtitle {
+  font-size: 9.5px;
+  color: #a7f3d0;
+}
+
+.pro-sheet[data-theme="pro-12"] .pro-contact-bar {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: 9.5px;
+}
+
+.pro-sheet[data-theme="pro-12"] .pro-body {
+  display: contents;
+}
+
+.pro-sheet[data-theme="pro-12"] .pro-main {
+  grid-area: main;
+  padding: 26px 26px 24px 30px;
+}
+
+.pro-sheet[data-theme="pro-12"] .pro-rail {
+  grid-area: rail;
+  background: var(--pro-rail-bg);
+  color: #ecfdf5;
+  border-left: 3px solid var(--pro-gold);
+  padding: 16px 18px 24px;
+  gap: 14px;
+}
+
+.pro-sheet[data-theme="pro-12"] .pro-rail .pro-section-title {
+  color: #fde68a;
+  border-bottom-color: rgba(255, 255, 255, 0.14);
+}
+
+.pro-sheet[data-theme="pro-12"] .pro-rail .pro-skill-label,
+.pro-sheet[data-theme="pro-12"] .pro-rail .pro-edu-degree {
+  color: #ffffff;
+}
+
+.pro-sheet[data-theme="pro-12"] .pro-rail .pro-edu-school {
+  color: #d1fae5;
+}
+
+.pro-sheet[data-theme="pro-12"] .pro-rail .pro-edu-meta {
+  color: #a7f3d0;
+}
+
+.pro-sheet[data-theme="pro-12"] .pro-rail .pro-edu-year {
+  color: #fde68a;
+}
+
+.pro-sheet[data-theme="pro-12"] .pro-rail .pro-edu-item {
+  border-bottom-color: rgba(255, 255, 255, 0.14);
+}
+
+.pro-sheet[data-theme="pro-12"] .pro-rail .pro-chip {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.2);
+  color: #ecfdf5;
+  font-size: 9px;
+}
+
+.pro-sheet[data-theme="pro-12"] .pro-cert-title {
+  color: #fef3c7;
+}
+
+.pro-sheet[data-theme="pro-12"] .pro-cert-meta {
+  color: #fde68a;
+}
+
+.pro-sheet[data-theme="pro-12"] .pro-lang-pill {
+  background: rgba(212, 175, 55, 0.18);
+  color: #fef3c7;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+}
+
+/* --------------------------------------------------------------------------
+   Theme 13: Imperial Plum Luxe
+   Diagonal plum satin header, champagne portrait ring, refined headings.
+   -------------------------------------------------------------------------- */
+.pro-sheet[data-theme="pro-13"] {
+  --pro-primary: #581c87;
+  --pro-primary-dark: #3b0764;
+  --pro-gold: #d6b370;
+  --pro-rail-bg: #f9f5fc;
+  --pro-rail-border: #e4d4f0;
+  --pro-ink: #22132e;
+  --pro-ink-soft: #432e54;
+  --pro-muted: #6c5380;
+  --pro-rule: #e0cef0;
+}
+
+.pro-sheet[data-theme="pro-13"] .pro-header {
+  background: linear-gradient(125deg, #2e084f 0%, #581c87 60%, #7e22ce 100%);
+  border-bottom: 4px solid #d6b370;
+  padding: 24px 32px 20px;
+}
+
+.pro-sheet[data-theme="pro-13"] .pro-monogram {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  border: 3px solid #d6b370;
+  box-shadow: 0 0 0 4px rgba(214, 179, 112, 0.25);
+}
+
+.pro-sheet[data-theme="pro-13"] .pro-section-title {
+  display: inline-flex;
+  background: #f3e8ff;
+  border-bottom: none;
+  padding: 3.5px 10px;
+  border-radius: 999px;
+  color: #581c87;
+  font-size: 9.75px;
+}
+
+.pro-sheet[data-theme="pro-13"] .pro-section-title::before {
+  background: #d6b370;
+  border-radius: 50%;
+}
+
+.pro-sheet[data-theme="pro-13"] .pro-summary-box {
+  background: #fbf8fe;
+  border-left: 3px solid #581c87;
+}
+
+.pro-sheet[data-theme="pro-13"] .pro-exp-date {
+  background: #581c87;
+  color: #ffffff;
+}
+
+.pro-sheet[data-theme="pro-13"] .pro-project-card {
+  border-color: #e4d4f0;
+  border-left: 3px solid #7e22ce;
+}
+
+.pro-sheet[data-theme="pro-13"] .pro-cert-card {
+  background: #f5effa;
+  border-color: #d8c2ea;
+  border-left-color: #d6b370;
+}
+
+.pro-sheet[data-theme="pro-13"] .pro-cert-title {
+  color: #3b0764;
+}
+
+.pro-sheet[data-theme="pro-13"] .pro-cert-meta {
+  color: #581c87;
+}
+
+.pro-sheet[data-theme="pro-13"] .pro-lang-pill {
+  background: #ede9fe;
+  color: #581c87;
+}
+
+/* --------------------------------------------------------------------------
+   Theme 14: Graphite Neon Lab
+   Dark graphite header with electric cyan accent bar & crisp white grid.
+   -------------------------------------------------------------------------- */
+.pro-sheet[data-theme="pro-14"] {
+  --pro-primary: #0891b2;
+  --pro-primary-dark: #155e75;
+  --pro-gold: #22d3ee;
+  --pro-rail-bg: #f1f5f9;
+  --pro-rail-border: #cbd5e1;
+  --pro-ink: #0f172a;
+  --pro-ink-soft: #334155;
+  --pro-muted: #64748b;
+  --pro-rule: #cbd5e1;
+}
+
+.pro-sheet[data-theme="pro-14"] .pro-header {
+  background: #18181b;
+  border-bottom: 4px solid #06b6d4;
+  padding: 24px 32px 20px;
+}
+
+.pro-sheet[data-theme="pro-14"] .pro-header::before,
+.pro-sheet[data-theme="pro-14"] .pro-header::after {
+  display: none;
+}
+
+.pro-sheet[data-theme="pro-14"] .pro-eyebrow {
+  background: #06b6d4;
+  color: #09090b;
+  padding: 2px 9px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px;
+  transform: skewX(-10deg);
+}
+
+.pro-sheet[data-theme="pro-14"] .pro-name {
+  font-family: 'Inter', sans-serif;
+  font-weight: 800;
+  font-size: 32px;
+  letter-spacing: -0.02em;
+}
+
+.pro-sheet[data-theme="pro-14"] .pro-monogram {
+  width: 124px;
+  height: 142px;
+  border-radius: 6px;
+  border: 2px solid #22d3ee;
+  background: #27272a;
+  color: #22d3ee;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.pro-sheet[data-theme="pro-14"] .pro-contact-item svg {
+  color: #22d3ee;
+}
+
+.pro-sheet[data-theme="pro-14"] .pro-section-title {
+  color: #0f172a;
+  font-family: 'JetBrains Mono', monospace;
+  border-bottom: 2px solid #06b6d4;
+}
+
+.pro-sheet[data-theme="pro-14"] .pro-section-title::before {
+  background: #06b6d4;
+  border-radius: 0;
+}
+
+.pro-sheet[data-theme="pro-14"] .pro-exp-date {
+  background: #18181b;
+  color: #22d3ee;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9.25px;
+  border-radius: 4px;
+}
+
+.pro-sheet[data-theme="pro-14"] .pro-project-card {
+  border: 1px solid #cbd5e1;
+  border-top: 3px solid #0891b2;
+  border-left: 1px solid #cbd5e1;
+  border-radius: 4px;
+}
+
+.pro-sheet[data-theme="pro-14"] .pro-cert-card {
+  background: #ecfeff;
+  border: 1px solid #67e8f9;
+  border-left: 3px solid #0891b2;
+}
+
+.pro-sheet[data-theme="pro-14"] .pro-cert-title {
+  color: #155e75;
+}
+
+.pro-sheet[data-theme="pro-14"] .pro-cert-meta {
+  color: #0891b2;
+}
+
+.pro-sheet[data-theme="pro-14"] .pro-lang-pill {
+  background: #18181b;
+  color: #22d3ee;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9.25px;
+}
+
+/* --------------------------------------------------------------------------
+   Theme 15: Sandstone Minimalist
+   Warm muted taupe banner with centered overlapping circular portrait.
+   -------------------------------------------------------------------------- */
+.pro-sheet[data-theme="pro-15"] {
+  --pro-primary: #7c6248;
+  --pro-primary-dark: #54402c;
+  --pro-gold: #b5946d;
+  --pro-rail-bg: #f7f3ee;
+  --pro-rail-border: #e3d9cc;
+  --pro-ink: #2c241b;
+  --pro-ink-soft: #4d4133;
+  --pro-muted: #786958;
+  --pro-rule: #ded3c5;
+}
+
+.pro-sheet[data-theme="pro-15"] .pro-header {
+  background: #e9dfd1;
+  color: #2c241b;
+  border-bottom: 2px solid #b5946d;
+  padding: 20px 32px 16px;
+  text-align: center;
+}
+
+.pro-sheet[data-theme="pro-15"] .pro-header::before,
+.pro-sheet[data-theme="pro-15"] .pro-header::after {
+  display: none;
+}
+
+.pro-sheet[data-theme="pro-15"] .pro-header-top {
+  flex-direction: column-reverse;
+  align-items: center;
+  gap: 8px;
+}
+
+.pro-sheet[data-theme="pro-15"] .pro-monogram {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: #fdfaf5;
+  border: 4px solid #ffffff;
+  color: #54402c;
+  box-shadow: 0 6px 20px rgba(84, 64, 44, 0.2);
+}
+
+.pro-sheet[data-theme="pro-15"] .pro-eyebrow {
+  color: #7c6248;
+}
+
+.pro-sheet[data-theme="pro-15"] .pro-name {
+  color: #2c241b;
+  font-size: 30px;
+}
+
+.pro-sheet[data-theme="pro-15"] .pro-subtitle {
+  color: #54402c;
+}
+
+.pro-sheet[data-theme="pro-15"] .pro-contact-bar {
+  justify-content: center;
+  color: #4d4133;
+  border-top: 1px solid #d4c6b4;
+}
+
+.pro-sheet[data-theme="pro-15"] .pro-contact-item svg {
+  color: #7c6248;
+}
+
+.pro-sheet[data-theme="pro-15"] .pro-section-title {
+  color: #54402c;
+  border-bottom: 1px solid #cfc1ae;
+}
+
+.pro-sheet[data-theme="pro-15"] .pro-cert-card {
+  background: #efe7dc;
+  border-color: #d6c8b6;
+  border-left-color: #7c6248;
+}
+
+.pro-sheet[data-theme="pro-15"] .pro-cert-title {
+  color: #3d2e1e;
+}
+
+.pro-sheet[data-theme="pro-15"] .pro-cert-meta {
+  color: #7c6248;
+}
+
+.pro-sheet[data-theme="pro-15"] .pro-lang-pill {
+  background: #e9dfd1;
+  color: #54402c;
+}
+
+/* --------------------------------------------------------------------------
+   Theme 16: Cobalt Newspaper Press
+   Editorial broadsheet masthead framed by thick black & cobalt rules.
+   -------------------------------------------------------------------------- */
+.pro-sheet[data-theme="pro-16"] {
+  --pro-primary: #1d4ed8;
+  --pro-primary-dark: #1e3a8a;
+  --pro-gold: #111827;
+  --pro-rail-bg: #f8fafc;
+  --pro-rail-border: #111827;
+  --pro-ink: #111827;
+  --pro-ink-soft: #2d3748;
+  --pro-muted: #4b5563;
+  --pro-rule: #111827;
+
+  font-family: 'Source Serif 4', Georgia, serif;
+}
+
+.pro-sheet[data-theme="pro-16"] .pro-header {
+  background: #ffffff;
+  color: #111827;
+  border-top: 6px solid #111827;
+  border-bottom: 3px double #1d4ed8;
+  padding: 20px 32px 14px;
+}
+
+.pro-sheet[data-theme="pro-16"] .pro-header::before,
+.pro-sheet[data-theme="pro-16"] .pro-header::after {
+  display: none;
+}
+
+.pro-sheet[data-theme="pro-16"] .pro-header-top {
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.pro-sheet[data-theme="pro-16"] .pro-monogram {
+  width: 120px;
+  height: 138px;
+  border-radius: 0;
+  border: 2px solid #111827;
+  background: #f1f5f9;
+  color: #1d4ed8;
+}
+
+.pro-sheet[data-theme="pro-16"] .pro-name {
+  font-size: 33px;
+  color: #111827;
+}
+
+.pro-sheet[data-theme="pro-16"] .pro-subtitle {
+  color: #1d4ed8;
+  font-family: 'Inter', sans-serif;
+}
+
+.pro-sheet[data-theme="pro-16"] .pro-eyebrow {
+  color: #4b5563;
+  font-family: 'Inter', sans-serif;
+}
+
+.pro-sheet[data-theme="pro-16"] .pro-contact-bar {
+  color: #1f2937;
+  border-top: 1px solid #cbd5e1;
+  font-family: 'Inter', sans-serif;
+}
+
+.pro-sheet[data-theme="pro-16"] .pro-contact-item svg {
+  color: #1d4ed8;
+}
+
+.pro-sheet[data-theme="pro-16"] .pro-section-title {
+  color: #111827;
+  border-bottom: 2px solid #111827;
+  font-family: 'Inter', sans-serif;
+}
+
+.pro-sheet[data-theme="pro-16"] .pro-section-title::before {
+  background: #1d4ed8;
+  border-radius: 0;
+}
+
+.pro-sheet[data-theme="pro-16"] .pro-summary-box {
+  background: transparent;
+  padding: 0;
+  border-left: none;
+}
+
+.pro-sheet[data-theme="pro-16"] .pro-chip {
+  border-radius: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+.pro-sheet[data-theme="pro-16"] .pro-project-card {
+  border-radius: 0;
+  border-left: 3px solid #1d4ed8;
+}
+
+.pro-sheet[data-theme="pro-16"] .pro-cert-card {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+  border-left-color: #1d4ed8;
+  border-radius: 0;
+}
+
+.pro-sheet[data-theme="pro-16"] .pro-cert-title {
+  color: #1e3a8a;
+}
+
+.pro-sheet[data-theme="pro-16"] .pro-cert-meta {
+  color: #1d4ed8;
+}
+
+/* --------------------------------------------------------------------------
+   Theme 17: Coral Studio Modern
+   Soft blush-coral accents, rounded executive cards, circular portrait.
+   -------------------------------------------------------------------------- */
+.pro-sheet[data-theme="pro-17"] {
+  --pro-primary: #be4d5c;
+  --pro-primary-dark: #8c2f3c;
+  --pro-gold: #e07a88;
+  --pro-rail-bg: #fff5f6;
+  --pro-rail-border: #f2d5d9;
+  --pro-ink: #29181b;
+  --pro-ink-soft: #4d3539;
+  --pro-muted: #7d5b61;
+  --pro-rule: #f0cfd4;
+}
+
+.pro-sheet[data-theme="pro-17"] .pro-header {
+  background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 100%);
+  color: #29181b;
+  border-left: 12px solid #be4d5c;
+  border-bottom: 1.5px solid #f0cfd4;
+  padding: 24px 30px 18px;
+}
+
+.pro-sheet[data-theme="pro-17"] .pro-header::before,
+.pro-sheet[data-theme="pro-17"] .pro-header::after {
+  display: none;
+}
+
+.pro-sheet[data-theme="pro-17"] .pro-monogram {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 3px solid #be4d5c;
+  color: #be4d5c;
+  box-shadow: 0 8px 20px rgba(190, 77, 92, 0.16);
+}
+
+.pro-sheet[data-theme="pro-17"] .pro-eyebrow {
+  color: #be4d5c;
+}
+
+.pro-sheet[data-theme="pro-17"] .pro-name {
+  font-family: 'Inter', sans-serif;
+  font-weight: 800;
+  font-size: 31px;
+  color: #29181b;
+}
+
+.pro-sheet[data-theme="pro-17"] .pro-subtitle {
+  color: #8c2f3c;
+}
+
+.pro-sheet[data-theme="pro-17"] .pro-contact-bar {
+  color: #4d3539;
+  border-top-color: #f0cfd4;
+}
+
+.pro-sheet[data-theme="pro-17"] .pro-contact-item svg {
+  color: #be4d5c;
+}
+
+.pro-sheet[data-theme="pro-17"] .pro-section-title {
+  color: #be4d5c;
+  border-bottom: 1.5px solid #f0cfd4;
+}
+
+.pro-sheet[data-theme="pro-17"] .pro-section-title::before {
+  background: #be4d5c;
+  border-radius: 50%;
+}
+
+.pro-sheet[data-theme="pro-17"] .pro-exp-date {
+  background: #be4d5c;
+  color: #ffffff;
+}
+
+.pro-sheet[data-theme="pro-17"] .pro-chip {
+  border-radius: 999px;
+  border-color: #e9c2c8;
+  color: #8c2f3c;
+}
+
+.pro-sheet[data-theme="pro-17"] .pro-cert-card {
+  background: #ffe9ec;
+  border-color: #f3c4cb;
+  border-left-color: #be4d5c;
+}
+
+.pro-sheet[data-theme="pro-17"] .pro-cert-title {
+  color: #8c2f3c;
+}
+
+.pro-sheet[data-theme="pro-17"] .pro-cert-meta {
+  color: #be4d5c;
+}
+
+.pro-sheet[data-theme="pro-17"] .pro-lang-pill {
+  background: #be4d5c;
+  color: #ffffff;
+}
+
+/* --------------------------------------------------------------------------
+   Theme 18: Carbon Tech Split
+   Deep charcoal top bar with warm amber-gold highlights & crisp grid.
+   -------------------------------------------------------------------------- */
+.pro-sheet[data-theme="pro-18"] {
+  --pro-primary: #b45309;
+  --pro-primary-dark: #78350f;
+  --pro-gold: #f59e0b;
+  --pro-rail-bg: #f8f8f7;
+  --pro-rail-border: #e5e5e0;
+  --pro-ink: #1c1917;
+  --pro-ink-soft: #44403c;
+  --pro-muted: #78716c;
+  --pro-rule: #d6d3d1;
+}
+
+.pro-sheet[data-theme="pro-18"] .pro-header {
+  background: #292524;
+  border-bottom: 4px solid #f59e0b;
+  padding: 24px 32px 20px;
+}
+
+.pro-sheet[data-theme="pro-18"] .pro-header::before,
+.pro-sheet[data-theme="pro-18"] .pro-header::after {
+  display: none;
+}
+
+.pro-sheet[data-theme="pro-18"] .pro-eyebrow {
+  color: #fbbf24;
+}
+
+.pro-sheet[data-theme="pro-18"] .pro-monogram {
+  width: 124px;
+  height: 142px;
+  border-radius: 6px;
+  border: 2.5px solid #f59e0b;
+  background: #44403c;
+  color: #fde68a;
+}
+
+.pro-sheet[data-theme="pro-18"] .pro-contact-item svg {
+  color: #fbbf24;
+}
+
+.pro-sheet[data-theme="pro-18"] .pro-section-title {
+  color: #1c1917;
+  border-bottom: 2px solid #f59e0b;
+}
+
+.pro-sheet[data-theme="pro-18"] .pro-section-title::before {
+  background: #b45309;
+  border-radius: 0;
+}
+
+.pro-sheet[data-theme="pro-18"] .pro-summary-box {
+  background: #fffbeb;
+  border-left: 3px solid #f59e0b;
+}
+
+.pro-sheet[data-theme="pro-18"] .pro-exp-date {
+  background: #292524;
+  color: #fbbf24;
+}
+
+.pro-sheet[data-theme="pro-18"] .pro-project-card {
+  border-left: 3px solid #f59e0b;
+}
+
+.pro-sheet[data-theme="pro-18"] .pro-cert-card {
+  background: #fef3c7;
+  border-color: #fcd34d;
+  border-left-color: #b45309;
+}
+
+.pro-sheet[data-theme="pro-18"] .pro-cert-title {
+  color: #78350f;
+}
+
+.pro-sheet[data-theme="pro-18"] .pro-cert-meta {
+  color: #b45309;
+}
+
+.pro-sheet[data-theme="pro-18"] .pro-lang-pill {
+  background: #fef3c7;
+  color: #78350f;
+}
+
+/* --------------------------------------------------------------------------
+   Theme 19: Lavender Clinical Calm
+   Calm clinical indigo-lavender palette, rounded portrait, airy soft rails.
+   -------------------------------------------------------------------------- */
+.pro-sheet[data-theme="pro-19"] {
+  --pro-primary: #4338ca;
+  --pro-primary-dark: #312e81;
+  --pro-gold: #818cf8;
+  --pro-rail-bg: #f5f5ff;
+  --pro-rail-border: #dce0fa;
+  --pro-ink: #1e1b4b;
+  --pro-ink-soft: #37306b;
+  --pro-muted: #6366a0;
+  --pro-rule: #d9dcf7;
+}
+
+.pro-sheet[data-theme="pro-19"] .pro-header {
+  background: linear-gradient(125deg, #eef2ff 0%, #e0e7ff 100%);
+  color: #1e1b4b;
+  border-bottom: 3px solid #4338ca;
+  padding: 24px 32px 18px;
+}
+
+.pro-sheet[data-theme="pro-19"] .pro-header::before,
+.pro-sheet[data-theme="pro-19"] .pro-header::after {
+  display: none;
+}
+
+.pro-sheet[data-theme="pro-19"] .pro-monogram {
+  width: 124px;
+  height: 140px;
+  border-radius: 18px;
+  background: #ffffff;
+  border: 2.5px solid #6366f1;
+  color: #312e81;
+  box-shadow: 0 6px 18px rgba(67, 56, 202, 0.14);
+}
+
+.pro-sheet[data-theme="pro-19"] .pro-eyebrow {
+  color: #4338ca;
+}
+
+.pro-sheet[data-theme="pro-19"] .pro-name {
+  color: #1e1b4b;
+  font-family: 'Inter', sans-serif;
+  font-weight: 800;
+  font-size: 31px;
+}
+
+.pro-sheet[data-theme="pro-19"] .pro-subtitle {
+  color: #4338ca;
+}
+
+.pro-sheet[data-theme="pro-19"] .pro-contact-bar {
+  color: #312e81;
+  border-top-color: #c7d2fe;
+}
+
+.pro-sheet[data-theme="pro-19"] .pro-contact-item svg {
+  color: #4338ca;
+}
+
+.pro-sheet[data-theme="pro-19"] .pro-section-title {
+  color: #4338ca;
+  border-bottom: 1.5px solid #c7d2fe;
+}
+
+.pro-sheet[data-theme="pro-19"] .pro-section-title::before {
+  background: #6366f1;
+  border-radius: 50%;
+}
+
+.pro-sheet[data-theme="pro-19"] .pro-exp-date {
+  background: #e0e7ff;
+  color: #312e81;
+}
+
+.pro-sheet[data-theme="pro-19"] .pro-cert-card {
+  background: #e0e7ff;
+  border-color: #a5b4fc;
+  border-left-color: #4338ca;
+}
+
+.pro-sheet[data-theme="pro-19"] .pro-cert-title {
+  color: #1e1b4b;
+}
+
+.pro-sheet[data-theme="pro-19"] .pro-cert-meta {
+  color: #4338ca;
+}
+
+.pro-sheet[data-theme="pro-19"] .pro-lang-pill {
+  background: #4338ca;
+  color: #ffffff;
+}
+
+/* --------------------------------------------------------------------------
+   Theme 20: Bronze Prestige Dossier
+   Dark espresso boardroom header, antique-bronze frame, cream rail.
+   -------------------------------------------------------------------------- */
+.pro-sheet[data-theme="pro-20"] {
+  --pro-primary: #4a3525;
+  --pro-primary-dark: #2c1e14;
+  --pro-gold: #b08d57;
+  --pro-rail-bg: #f6f1ea;
+  --pro-rail-border: #dfd3c3;
+  --pro-ink: #241911;
+  --pro-ink-soft: #473629;
+  --pro-muted: #725d4c;
+  --pro-rule: #d9cbb8;
+}
+
+.pro-sheet[data-theme="pro-20"] .pro-header {
+  background: linear-gradient(135deg, #21160e 0%, #3d2a1c 62%, #4a3525 100%);
+  border-bottom: 4px double #b08d57;
+  padding: 25px 32px 20px;
+}
+
+.pro-sheet[data-theme="pro-20"] .pro-monogram {
+  width: 126px;
+  height: 144px;
+  border-radius: 8px;
+  border: 3px double #d4b483;
+  background: rgba(176, 141, 87, 0.14);
+  color: #e8cfa4;
+}
+
+.pro-sheet[data-theme="pro-20"] .pro-eyebrow {
+  color: #d4b483;
+}
+
+.pro-sheet[data-theme="pro-20"] .pro-name {
+  font-size: 32px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.pro-sheet[data-theme="pro-20"] .pro-contact-item svg {
+  color: #d4b483;
+}
+
+.pro-sheet[data-theme="pro-20"] .pro-section-title {
+  color: #4a3525;
+  border-bottom: 1.5px solid #b08d57;
+}
+
+.pro-sheet[data-theme="pro-20"] .pro-section-title::before {
+  background: #b08d57;
+  border-radius: 50%;
+}
+
+.pro-sheet[data-theme="pro-20"] .pro-summary-box {
+  background: #fbf8f3;
+  border-left: 3px solid #b08d57;
+}
+
+.pro-sheet[data-theme="pro-20"] .pro-exp-date {
+  background: #ede3d4;
+  color: #4a3525;
+}
+
+.pro-sheet[data-theme="pro-20"] .pro-project-card {
+  border-color: #dfd3c3;
+  border-left: 3px solid #4a3525;
+}
+
+.pro-sheet[data-theme="pro-20"] .pro-cert-card {
+  background: #ede3d4;
+  border-color: #cbb596;
+  border-left-color: #4a3525;
+}
+
+.pro-sheet[data-theme="pro-20"] .pro-cert-title {
+  color: #2c1e14;
+}
+
+.pro-sheet[data-theme="pro-20"] .pro-cert-meta {
+  color: #5d432e;
+}
+
+.pro-sheet[data-theme="pro-20"] .pro-lang-pill {
+  background: #4a3525;
+  color: #f3e4c7;
+}
+
+/* ---------- Mobile & Print Safeguards ---------- */
+@media screen and (max-width: 840px) {
+  .pro-sheet[data-theme="pro-12"] {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .pro-sheet[data-theme="pro-12"] .pro-body {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+@media print {
+  .pro-sheet[data-theme="pro-12"] {
+    display: grid !important;
+    grid-template-columns: 1fr 74mm !important;
+  }
+}
